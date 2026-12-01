@@ -1,0 +1,16 @@
+{
+  "input_dir": "../Playlists",
+  "line_format": "title-artist",
+  "recursive": false,
+  "strip_numeric_prefix": true,
+  "exclude_files": [
+    "README.txt"
+  ],
+  "privacy": "PRIVATE",
+  "request_delay_seconds": 0.35,
+  "batch_size": 50,
+  "preserve_duplicates": true,
+  "must_be_complete_playlists": [
+    "Sort Later"
+  ]
+}

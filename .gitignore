@@ -1,0 +1,4 @@
+browser.json
+workspaces/
+__pycache__/
+*.pyc
